@@ -9,8 +9,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # Environment variables
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -24,7 +22,6 @@ dist/
 Thumbs.db
 
 # IDE files
-.vscode/
 .idea/
 
 # Cache
@@ -57,8 +54,6 @@ frontend/dist/
 # =====================
 # Env files
 # =====================
-.env
-.env.*
 
 # =====================
 # Logs
@@ -68,7 +63,6 @@ frontend/dist/
 # =====================
 # OS / IDE
 # =====================
-.vscode/
 .idea/
 .DS_Store
 Thumbs.db
@@ -83,3 +77,4 @@ Backend/chroma_db/
 
 Backend/app/ingestion/pdfs/
 Backend/app/ingestion/chroma_db/
+config.bat
